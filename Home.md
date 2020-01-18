@@ -10,5 +10,5 @@ Terraさんのブログ（Windows実験室）<http://winwin0424terra.seesaa.net/
 [Micky Newさんのdropbox](https://www.dropbox.com/sh/ee1tc7lhp72vzi3/AADGrTjejPDrMRalltlHoPwaa?dl=0):MZ-2000   
 
 # 開発用リファレンス
-wikiにあったら便利だと思うことを気が付いたら追記予定。
+wikiにあったら便利だと思うことを気が付いたら追記予定。  
 [ポートリファレンス](https://github.com/mkomakonkon/MZ-2000/wiki/MZ-2000_port)

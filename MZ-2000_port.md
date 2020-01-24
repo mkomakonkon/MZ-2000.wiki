@@ -35,6 +35,19 @@
 | PC1 | H | メモリをノーマル状態とし$0000スタート | NST |
 | PC0 | - | (Lに固定) | VGATE |
 
+### ポートアドレス＝＄E3(8255モードコントロール）
+intersil 82C55A DATASHEETより
+| データbit | アクティブ | コントロール内容 | グループ |
+| --- | --- | --- | --- |
+| D7 | - | PORT C(LOWER) 1=INPUT/0=OUTPUT | B |
+| D6 | L | PORT B 1=INPUT/0=OUTPUT | B |
+| D5 | H | MODE SELECTION 0=MODE0/1=MODE1 | B |
+| D4 | L | PORT C(UPPER) 1=INPUT/0=OUTPUT | A |
+| D3 | L | PORT A 1=INPUT/0=OUTPUT | A |
+| D2 | - | MODE SELECTION | A |
+| D1 | H |  | A |
+| D0 | H | MODE SET FLAG | - |
+
 ### ポートアドレス＝＄E8(PIOポートA）
 | ポート端子 | アクティブ | コントロール内容 | 信号名 |
 | --- | --- | --- | --- |

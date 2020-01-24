@@ -39,13 +39,13 @@
 #### intersil 82C55A DATASHEETより  
 | データbit | アクティブ | コントロール内容 | グループ |
 | --- | --- | --- | --- |
-| D7 | X | PORT C(LOWER) 1=INPUT/0=OUTPUT | B |
-| D6 | X | PORT B 1=INPUT/0=OUTPUT | B |
-| D5 | X | MODE SELECTION 0=MODE0/1=MODE1 | B |
-| D4 | X | PORT C(UPPER) 1=INPUT/0=OUTPUT | A |
-| D3 | X | PORT A 1=INPUT/0=OUTPUT | A |
-| D2<br>D1 | <br>00<br>01<br>1X | MODE SELECTION<br>MODE 0<br>MODE 1<br>MODE 2 | A |
-| D0 | H | MODE SET FLAG | - |
+| D0 | X | PORT C(LOWER) 1=INPUT/0=OUTPUT | B |
+| D1 | X | PORT B 1=INPUT/0=OUTPUT | B |
+| D2 | X | MODE SELECTION 0=MODE0/1=MODE1 | B |
+| D3 | X | PORT C(UPPER) 1=INPUT/0=OUTPUT | A |
+| D4 | X | PORT A 1=INPUT/0=OUTPUT | A |
+| D5<br>D6 | <br>00<br>01<br>1X | MODE SELECTION<br>MODE 0<br>MODE 1<br>MODE 2 | A |
+| D7 | H | MODE SET FLAG | - |
 
 ### ポートアドレス＝＄E8(PIOポートA）
 | ポート端子 | アクティブ | コントロール内容 | 信号名 |

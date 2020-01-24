@@ -44,7 +44,7 @@
 | D2 | X | MODE SELECTION 0=MODE0/1=MODE1 | B |
 | D3 | X | PORT C(UPPER) 1=INPUT/0=OUTPUT | A |
 | D4 | X | PORT A 1=INPUT/0=OUTPUT | A |
-| D5<br>D6 | <br>00<br>01<br>1X | MODE SELECTION<br>MODE 0<br>MODE 1<br>MODE 2 | A |
+| D5<br>D6 | 65<br>00<br>01<br>1X | MODE SELECTION<br>MODE 0<br>MODE 1<br>MODE 2 | A |
 | D7 | H | MODE SET FLAG | - |
 
 ### ポートアドレス＝＄E8(PIOポートA）

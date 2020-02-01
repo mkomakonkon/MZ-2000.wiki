@@ -18,12 +18,12 @@ wikiにあったら便利だと思うことを気が付いたら追記予定。
 POKE$952,0：オートリピート  
 POKE$952,$A6：オートリピート解除  
 
-wav→mzt  
+## wav→mzt  
 [■MZ-2000用テープ読み取りツールGUI版](http://www7a.biglobe.ne.jp/~tsuneoka/MZ/index.html)  
 [■Wav2bin](http://www2s.biglobe.ne.jp/~kachan/w2b/)  
 0004h スタートアドレス
 0080h～スタートアドレス先頭データ  
-mzt→wav  
+## mzt→wav  
 [■Bin2wav](http://www2s.biglobe.ne.jp/~kachan/b2w/)  
-mze  
+## mze  
 1000h～に0000h～のデータがある  

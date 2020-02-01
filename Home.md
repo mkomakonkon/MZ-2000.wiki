@@ -16,4 +16,4 @@ wikiにあったら便利だと思うことを気が付いたら追記予定。
 [8ビット CPU Z80命令セット](http://www.yamamo10.jp/yamamoto/comp/Z80/instructions/index.php)  
 [Z80アセンブラの小技](http://ticalc.fc2web.com/dev/z80_trick.html#bitrev)  
 POKE$952,0：オートリピート  
-POKE$952,166：オートリピート解除  
+POKE$952,$A6：オートリピート解除  

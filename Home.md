@@ -13,7 +13,7 @@ Terraさんのブログ（Windows実験室）<http://winwin0424terra.seesaa.net/
 wikiにあったら便利だと思うことを気が付いたら追記予定。  
 [ポートリファレンス](https://github.com/mkomakonkon/MZ-2000/wiki/MZ-2000_port)  
 [MZ-2000_ASCIIコード](https://github.com/mkomakonkon/MZ-2000/blob/master/image/MZ-2000_ASCII_CODE.png)  
-[Z80寧玲説明書](http://userweb.alles.or.jp/chunichidenko/nd3setumeisyo/nd3_z80meirei.pdf)  
+[Z80命令説明書](http://userweb.alles.or.jp/chunichidenko/nd3setumeisyo/nd3_z80meirei.pdf)  
 [8ビット CPU Z80命令セット](http://www.yamamo10.jp/yamamoto/comp/Z80/instructions/index.php)  
 [Z80アセンブラの小技](http://ticalc.fc2web.com/dev/z80_trick.html#bitrev)  
 POKE$952,0：オートリピート  

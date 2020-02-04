@@ -1,4 +1,4 @@
-＃Emuz-2200のセットアップ方法
+# Emuz-2200のセットアップ方法
 
 ■エミュレータの入手
 http://takeda-toshiya.my.coocan.jp/common/index.html

@@ -7,5 +7,5 @@
 #### LIST [<行番号>][,][<行番号>]  
 ・プログラムを表示する。 
 | --- |
-|LIST………全行表示<br>LISTm……m行のみ表示<br>LISTm,……m行以下表示<br>LISTm,n…m行からn行まで表示<br>LIST,n…先頭からn行まで表示|
+|LIST………全行表示<br>LISTm……m行のみ表示<br>LISTm,……m行以下表示<br>LISTm,n…m行からn行まで表示<br>LIST,n……先頭からn行まで表示|
 |","は"-"でも可|

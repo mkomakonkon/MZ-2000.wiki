@@ -1,6 +1,6 @@
 # DISPLAY関連  
 ■メモリマップ 
-VRAM 
+|VRAM|  
 | --- |
 |$D000～<BR>$DEFF|
 

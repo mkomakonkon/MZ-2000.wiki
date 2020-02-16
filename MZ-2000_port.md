@@ -36,7 +36,7 @@
 | PC0 | - | (Lに固定) | VGATE |
 
 ### ポートアドレス＝＄E3(8255モードコントロール）
-#### intersil 82C55A DATASHEETより  
+#### [intersil 82C55A DATASHEET](https://www.renesas.com/eu/en/www/doc/datasheet/82c55a.pdf)より  
 | データbit | アクティブ | コントロール内容 | グループ |
 | --- | --- | --- | --- |
 | D7 | H | MODE SET FLAG | - |

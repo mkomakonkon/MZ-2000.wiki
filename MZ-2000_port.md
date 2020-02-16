@@ -40,7 +40,7 @@
 | データbit | アクティブ | コントロール内容 | グループ |
 | --- | --- | --- | --- |
 | D7 | H | MODE SET FLAG | - |
-| D6<br>D5 | 65<br>00<br>01<br>1X | MODE SELECTION<br>MODE 0-Basic Input/Outpu<br>MODE 1-Strobed Input/Output<br>MODE 2-Bidirectional Bus | A |
+| D6<br>D5 | 65<br>00<br>01<br>1X | MODE SELECTION<br>MODE 0-Basic Input/Output<br>MODE 1-Strobed Input/Output<br>MODE 2-Bidirectional Bus | A |
 | D4 | X | PORT A 1=INPUT/0=OUTPUT | A |
 | D3 | X | PORT C(UPPER) 1=INPUT/0=OUTPUT | A |
 | D2 | X | MODE SELECTION 0=MODE0/1=MODE1 | B |

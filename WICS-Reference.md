@@ -21,3 +21,5 @@
 |0E|N|CRLF2|1E|||
 |0F|O|PRINTER OFF|1F|||
 
+LIST[<行番号>][,][<行番号>]  
+

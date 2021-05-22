@@ -1,5 +1,5 @@
 # エミュレータのありか
-[EmuZ-2000 TF-Edition](http://fukui.s17.xrea.com/comp/mz2000/emulator.html#DOWNLOADS)：状態ファイルで運用出来て便利ですが、開発終了したそうです。その割にチョコチョコバージョンアップしているような？  
+[EmuZ-2000 TF-Edition](http://fukui.s17.xrea.com/retro/mz2000/emulator.html)：状態ファイルで運用出来て便利ですが、開発終了したそうです。その割にチョコチョコバージョンアップしているような？  
 [EmuZ-2200](http://takeda-toshiya.my.coocan.jp/common/index.html)：2画面対応や16ビットボード対応しています。「Download」で検索すると見つかります。
 [セットアップ方法](https://github.com/mkomakonkon/MZ-2000/wiki/SETUP_EmuZ-2200)
 

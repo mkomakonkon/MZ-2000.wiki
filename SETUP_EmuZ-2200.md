@@ -31,7 +31,9 @@ mz2200.exeにてエミュレータが起動する。
 LIST/P で、mz2200.exeと同じフォルダに出力される。  
 
 ■その他  
-キーマップがEmuz-2000と違って分かりにくい…  
-BREAK     :Num Lock  
-SHIFT LOCK:Ctrl(古いVerではCaps LockだったがWICSに反応しなかった)  
+キーマップがEmuz-2000と違って分かりにくい上にバージョンで異なる  
+以下は2022/12/31版のキーマップ
+BREAK     :Pause/Break  
+SHIFT LOCK:Ctrl  
 かな       :カタカナ、ひらがな  
+[履歴](http://takeda-toshiya.my.coocan.jp/mz80b/index.html)  

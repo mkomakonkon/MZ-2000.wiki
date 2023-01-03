@@ -31,6 +31,6 @@ mz2200.exeにてエミュレータが起動する。
 LIST/P で、mz2200.exeと同じフォルダに出力される。  
 
 ■その他  
-キーマップがEmuz-2000と違って分かりにくい…
+キーマップがEmuz-2000と違って分かりにくい…  
 BREAK     :Num Lock  
 SHIFT LOCK:Alt  

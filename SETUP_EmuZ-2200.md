@@ -33,4 +33,5 @@ LIST/P で、mz2200.exeと同じフォルダに出力される。
 ■その他  
 キーマップがEmuz-2000と違って分かりにくい…  
 BREAK     :Num Lock  
-SHIFT LOCK:Alt  
+SHIFT LOCK:Caps Lock?(WICSに反応しない…)  
+かな       :カタカナ、ひらがな  

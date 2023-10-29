@@ -254,7 +254,7 @@ WICSにはCONSOLEなどのコマンドが無いが、ASCIIコード(TS-2000の�
 40 PRINT %5 A,B,C  
 READY  
 RUN  
-    3    2    1  
+"    3    2    1"  
 READY  
   
 #### OUT <I/O番地>, <式>  

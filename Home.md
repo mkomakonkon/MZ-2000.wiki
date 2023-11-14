@@ -12,6 +12,7 @@ Terraさんのブログ（Windows実験室）<http://winwin0424terra.seesaa.net/
 [https://archive.org/](https://archive.org/)ここに無い物の情報があればyoutubeの書き込みとかで教えて欲しいです。
 [http://www.idealine.info/sharpmz/](http://www.idealine.info/sharpmz/)エミュの設定とかに必要なものが落ちています。  
 [https://original.sharpmz.org/](https://original.sharpmz.org/)上のミラーサイト？（昔は別のサイトだった気が…）  
+[http://www.sharpmz.no/](https://web.archive.org/web/20190905115607/http://www.sharpmz.no/)閉鎖されたサイト？のアーカイブ
 
 # 開発用リファレンス
 wikiにあったら便利だと思うことを気が付いたら追記予定。  

@@ -1,180 +1,224 @@
-CommonSourceCodeProject Debugger Command Reference
-（based on src/debugger.cpp）
-このドキュメントは CommonSourceCodeProject に含まれるデバッガコンソールのコマンド一覧と具体的な使用例をまとめたものです。
+## 📘 CommonSourceCodeProject Debugger Command Reference（Rev.0.2）
 
-📘 目次
-- メモリ操作
-- I/O ポート操作
-- レジスタ操作
-- 逆アセンブル
-- 検索
-- シンボル管理
-- ブレークポイント
-- 実行制御
-- ファイル入出力
-- VM/デバイス制御
-- その他
+このページは CommonSourceCodeProject に含まれるデバッガコンソールの  
+**全コマンドを体系的にまとめたリファレンス**です。
 
-メモリ操作
-D [start] [end]
-メモリダンプ（16バイト × 8 行）
-例
+---
+
+## メモリ操作
+
+### `D [start] [end]`
+メモリダンプ（16 バイト × 8 行）
+
+**例:**
+```text
 D 1000 10FF
+```
 
-
-DI [start] [end]
+### `DI [start] [end]`
 ビット反転してダンプ（デバッグ用）
 
-E <addr> <byte...>
+---
+
+### `E <addr> <byte...>`
 メモリへバイト列を書き込み
-例
+
+**例:**
+```text
 E 2000 12 34 56 78
+```
 
+### `EB <addr> <byte...>`
+バイト書き込み（`E` と同義）
 
-EB（同義）
-バイト書き込み
-EW <addr> <word...>
+### `EW <addr> <word...>`
 16bit ワード書き込み
-ED <addr> <dword...>
+
+### `ED <addr> <dword...>`
 32bit 書き込み
-EA <addr> "<ascii>"
+
+### `EA <addr> "<ascii>"`
 ASCII 文字列を書き込み
-例
+
+**例:**
+```text
 EA 3000 "HELLO"
+```
 
+---
 
+## I/O ポート操作
 
-I/O ポート操作
-I <port>
-8bit 入力
-IB <port>
-同上
-IW <port>
-16bit 入力
-ID <port>
-32bit 入力
+### 入力
 
-O <port> <value>
-8bit 出力
-OB <port> <value>
-同上
-OW <port> <value>
-16bit 出力
-OD <port> <value>
-32bit 出力
+`I <port>` 8bit 入力  
+`IB <port>` 同上  
+`IW <port>` 16bit 入力  
+`ID <port>` 32bit 入力  
 
-レジスタ操作
-R
+### 出力
+
+`O <port> <value>` 8bit 出力  
+`OB <port> <value>` 同上  
+`OW <port> <value>` 16bit 出力  
+`OD <port> <value>` 32bit 出力  
+
+---
+
+## レジスタ操作
+
+### `R`
 レジスタ一覧表示
-R <reg> <value>
+
+### `R <reg> <value>`
 レジスタ書き換え
-例
+
+**例:**
+```text
 R PC 4000
+```
 
+---
 
+## 逆アセンブル
 
-逆アセンブル
-U [start] [end]
+### `U [start] [end]`
 逆アセンブル表示
-例
+
+**例:**
+```text
 U 4000 40FF
+```
 
-
-UT [steps]
-CPU トレースログを逆アセンブル表示
+### `UT [steps]`
+CPU トレースログを逆アセンブル表示  
 デフォルト 128 ステップ
 
-検索
-S <start> <end> <byte...>
+---
+
+## 検索
+
+### `S <start> <end> <byte...>`
 メモリ内のバイト列検索
-例
+
+**例:**
+```text
 S 0000 FFFF 12 34 56
+```
 
+---
 
+## シンボル管理
 
-シンボル管理
-N <filename>
+### `N <filename>`
 ロード/セーブ対象ファイル名を設定
-L [start] [end]
-- .sym → シンボル読み込み
-- .hex → Intel HEX 読み込み
-- その他 → バイナリ読み込み
-W <start> <end>
+
+### `L [start] [end]`
+- `.sym` → シンボル読み込み  
+- `.hex` → Intel HEX 読み込み  
+- その他 → バイナリ読み込み  
+
+### `W <start> <end>`
 バイナリまたは Intel HEX 形式で書き出し
-SC
+
+### `SC`
 シンボル全削除
-SL
+
+### `SL`
 シンボル一覧表示
 
-ブレークポイント
-実行アドレス系
-BP <addr>
-実行ブレークポイント
-CP <addr>
-チェックポイント（break しない）
+---
 
-メモリアクセス系
-RBP <addr>
-メモリ Read ブレーク
-WBP <addr>
-メモリ Write ブレーク
-RCP / WCP <addr>
-チェックポイント版
+## ブレークポイント
 
-I/O アクセス系
-IBP <port> [mask]
-I/O Read ブレーク
-OBP <port> [mask]
-I/O Write ブレーク
-ICP / OCP <port> [mask]
-チェックポイント版
+### 実行アドレス系
 
-ブレークポイント管理
-BC / RBC / WBC / IBC / OBC {*,index...}
-ブレークポイント削除
-BD / RBD / WBD / IBD / OBD {*,index...}
-ブレークポイント無効化
-BE / RBE / WBE / IBE / OBE {*,index...}
-ブレークポイント有効化
-BL / RBL / WBL
-ブレークポイント一覧
-IBL / OBL
-I/O ブレークポイント一覧
+`BP <addr>` 実行ブレークポイント  
+`CP <addr>` チェックポイント（break しない）  
 
-実行制御
-G
+---
+
+### メモリアクセス系
+
+`RBP <addr>` メモリ Read ブレーク  
+`WBP <addr>` メモリ Write ブレーク  
+`RCP <addr>` Read チェックポイント  
+`WCP <addr>` Write チェックポイント  
+
+---
+
+### I/O アクセス系
+
+`IBP <port> [mask]` I/O Read ブレーク  
+`OBP <port> [mask]` I/O Write ブレーク  
+`ICP <port> [mask]` Read チェックポイント  
+`OCP <port> [mask]` Write チェックポイント  
+
+---
+
+### ブレークポイント管理
+
+`BC / RBC / WBC / IBC / OBC {*,index...}` ブレークポイント削除  
+`BD / RBD / WBD / IBD / OBD {*,index...}` ブレークポイント無効化  
+`BE / RBE / WBE / IBE / OBE {*,index...}` ブレークポイント有効化  
+
+`BL / RBL / WBL` ブレークポイント一覧  
+`IBL / OBL` I/O ブレークポイント一覧  
+
+---
+
+## 実行制御
+
+### `G`
 実行再開（ESC で停止）
-G <addr>
+
+### `G <addr>`
 指定アドレスで停止（ブレークポイント無視）
-P
+
+### `P`
 ステップオーバー（次の命令まで）
-T [count]
+
+### `T [count]`
 ステップイン（デフォルト 1）
 
-ファイル入出力
-> <filename>
+---
+
+## ファイル入出力
+
+### `> <filename>`
 ログ出力開始
-< <filename>
+
+### `< <filename>`
 コマンドファイル読み込み
 
-VM/デバイス制御
-! reset [all|cpu|target]
+---
+
+## VM / デバイス制御
+
+### `! reset [all|cpu|target]`
 リセット
-! key <code> [msec]
+
+### `! key <code> [msec]`
 キー押下をエミュレート
-! device
+
+### `! device`
 デバッガ対応デバイス一覧
-! device <id>
+
+### `! device <id>`
 ターゲットデバイス切替
-! cpu
+
+### `! cpu`
 デバッガ対応 CPU 一覧
-! cpu <id>
+
+### `! cpu <id>`
 CPU 切替
 
-その他
-!! <text>
+---
+
+## その他
+
+### `!! <text>`
 コメント（何もしない）
-?
+
+### `?`
 ヘルプ表示
-
-

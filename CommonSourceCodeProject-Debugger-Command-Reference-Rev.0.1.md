@@ -2,6 +2,11 @@
 
 このページは CommonSourceCodeProject に含まれるデバッガコンソールの  
 **全コマンドを体系的にまとめたリファレンス**です。
+Copilotに以下の依頼で
+
+https://raw.githubusercontent.com/kuran-kuran/CommonSourceCodeProject/refs/heads/develop/src/debugger.cpp からデバッガのコマンドとそれぞれの具体的な使い方を教えて GithubでリファレンスにしたいのでMarkdown形式で表現して
+その Markdown を、プレビューではなく “Markdown のソース” として、コードブロックで出力してください。
+
 
 ---
 

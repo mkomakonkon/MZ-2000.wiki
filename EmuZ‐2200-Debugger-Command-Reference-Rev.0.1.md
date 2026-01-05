@@ -1,4 +1,4 @@
-## 📘 CommonSourceCodeProject Debugger Command Reference（Rev.0.2）
+## 📘 CommonSourceCodeProject Debugger Command Reference（Rev.0.1）
 
 このページは CommonSourceCodeProject に含まれるデバッガコンソールの  
 **全コマンドを体系的にまとめたリファレンス**です。

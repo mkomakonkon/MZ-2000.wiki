@@ -15,7 +15,8 @@ Terraさんのブログ（Windows実験室）<http://winwin0424terra.seesaa.net/
 [http://www.idealine.info/sharpmz/](http://www.idealine.info/sharpmz/)エミュの設定とかに必要なものが落ちています。  
 [https://original.sharpmz.org/](https://original.sharpmz.org/)上のミラーサイト？（昔は別のサイトだった気が…）  
 [http://www.sharpmz.no/](https://web.archive.org/web/20190905115607/http://www.sharpmz.no/)閉鎖されたサイト？のアーカイブ<br>
-kran_kranさんのページ(アルゴの記憶)<https://daimonsoft.info/argo/index.html>
+kran_kranさんのページ(アルゴの記憶)<https://daimonsoft.info/argo/index.html><br>
+[https://github.com/yanataka60/MZ-2000_SD](https://github.com/yanataka60/MZ-2000_SD)yanatakaさんのサイト<br>
 
 # 開発用リファレンス
 wikiにあったら便利だと思うことを気が付いたら追記予定。  

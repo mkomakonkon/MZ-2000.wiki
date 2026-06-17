@@ -21,7 +21,7 @@ yanatakaさんのサイト<br>
 <https://github.com/yanataka60/EMM_for_MZ-2000><br>
 <https://github.com/yanataka60/MZ-2000_SD-NiseRamFile-><br>
 <br>
-[AILZ80ASM](https://github.com/AILight/AILZ80ASM)MZ-2000上でのEDAS開発からこのアセンブラに移行して開発効率が激的に上がりました！！<br>
+[AILZ80ASM](https://github.com/AILight/AILZ80ASM)MZ-2000上でのEDAS環境からこのアセンブラに移行して開発効率が激的に上がりました！！<br>
 
 # 開発用リファレンス
 wikiにあったら便利だと思うことを気が付いたら追記予定。  

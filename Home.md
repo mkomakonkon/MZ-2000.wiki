@@ -16,6 +16,7 @@ Terraさんのブログ（Windows実験室）<http://winwin0424terra.seesaa.net/
 [https://original.sharpmz.org/](https://original.sharpmz.org/)上のミラーサイト？（昔は別のサイトだった気が…）  
 [http://www.sharpmz.no/](https://web.archive.org/web/20190905115607/http://www.sharpmz.no/)閉鎖されたサイト？のアーカイブ<br>
 kran_kranさんのページ(アルゴの記憶)<https://daimonsoft.info/argo/index.html><br>
+EmuZ-2200分家<https://github.com/kuran-kuran/CommonSourceCodeProject/releases><br>
 yanatakaさんのサイト<br>
 <https://github.com/yanataka60/MZ-2000_SD><br>
 <https://github.com/yanataka60/EMM_for_MZ-2000><br>

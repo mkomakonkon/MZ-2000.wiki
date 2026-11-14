@@ -35,6 +35,7 @@ wikiにあったら便利だと思うことを気が付いたら追記予定。
 [Z80アセンブラの小技](http://ticalc.fc2web.com/dev/z80_trick.html#bitrev)  
 POKE$952,0：オートリピート  
 POKE$952,$A6：オートリピート解除  
+[WeAct RP2350BCoreBoard](https://github.com/WeActStudio/WeActStudio.RP2350BCoreBoard/tree/main)  
 
 ## wav→mzt  
 [■MZ-2000用テープ読み取りツールGUI版](http://www7a.biglobe.ne.jp/~tsuneoka/MZ/index.html)  
